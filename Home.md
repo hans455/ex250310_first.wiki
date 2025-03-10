@@ -1,8 +1,8 @@
 
 Welcome to the ex250310_first wiki!
 
-[네이버~](https://www.naver.com
-)
+[네이버~](https://www.naver.com)
+ [C언어 주요 문법 정리~](
 
 
 ***
@@ -11,7 +11,8 @@ Welcome to the ex250310_first wiki!
 * 메롱2
 
 ## 2. 연습 제목 2
->  테그1
+
+테그1
 > 테그2
 ```c
 #include <stdio.h>
@@ -20,6 +21,4 @@ int main()
   return 0;
 }
 ```
-
-
 
